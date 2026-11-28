@@ -1,0 +1,12 @@
+{
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "transformers": "5.23.0",
+  "peft": "0.21.3",
+  "bitsandbytes": "0.50.2",
+  "accelerate": "1.16.0",
+  "datasets": "5.2.0",
+  "gpu": "Tesla T4",
+  "gpu_total_gb": 14.56
+}

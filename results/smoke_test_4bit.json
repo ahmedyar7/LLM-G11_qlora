@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "quant": "nf4 + double quant, fp16 compute",
+  "load_seconds": 98.1,
+  "gpu_mem_after_load_gb": 1.074,
+  "peak_gpu_mem_gb": 1.223,
+  "footprint_gb": 1.045,
+  "question": "Cholestasis associated with small bowel atresia: do we always need to investigate?",
+  "true_label": "no",
+  "label_logits": {
+    "yes": 23.1875,
+    "no": 21.1875,
+    "maybe": 21.734375
+  },
+  "predicted_label": "yes",
+  "generated": "Yes\n\nExplanation: The study indicates that cholestasis is common in patients with small bowel atresia and can be a sign of prolonged nutritional support. However, it also suggests that not all cases"
+}
