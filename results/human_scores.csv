@@ -1,0 +1,4 @@
+model,correctness,relevance,factual_accuracy,clarity_usefulness,overall,n_raters
+baseline_fp16,2.9,4.733,3.667,3.967,3.817,3
+lora_fp16,3.667,4.3,3.867,3.967,3.95,3
+qlora_nf4,3.7,4.433,3.667,4.033,3.958,3

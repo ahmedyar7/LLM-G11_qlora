@@ -1,0 +1,71 @@
+{
+  "tag": "lora_fp16",
+  "base": "fp16",
+  "double_quant": null,
+  "adapter": "/content/drive/MyDrive/cs417_g11_qlora/adapters/lora_fp16",
+  "split": "test",
+  "n": 400,
+  "accuracy": 0.73,
+  "macro_f1": 0.5094,
+  "per_class": {
+    "yes": {
+      "precision": 0.7338,
+      "recall": 0.8733,
+      "f1": 0.7975,
+      "support": 221
+    },
+    "no": {
+      "precision": 0.7279,
+      "recall": 0.7333,
+      "f1": 0.7306,
+      "support": 135
+    },
+    "maybe": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 44
+    }
+  },
+  "confusion_true_by_pred": {
+    "yes": {
+      "yes": 193,
+      "no": 28,
+      "maybe": 0
+    },
+    "no": {
+      "yes": 35,
+      "no": 99,
+      "maybe": 1
+    },
+    "maybe": {
+      "yes": 35,
+      "no": 9,
+      "maybe": 0
+    }
+  },
+  "accuracy_ci95": [
+    0.685,
+    0.7725
+  ],
+  "macro_f1_ci95": [
+    0.4805,
+    0.537
+  ],
+  "mean_label_mass": 0.9976,
+  "pred_counts": {
+    "yes": 263,
+    "no": 136,
+    "maybe": 1
+  },
+  "gpu_mem_after_load_gb": 2.944,
+  "peak_gpu_mem_eval_gb": 3.644,
+  "load_seconds": 11.3,
+  "score_seconds": 50.5,
+  "gen_split": "rating10",
+  "gen_seconds": 8.6,
+  "gen_label_accuracy": 0.7,
+  "gen_invalid_format": 0,
+  "gpu": "Tesla T4",
+  "command": "src/eval.py --tag lora_fp16 --base fp16 --adapter /content/drive/MyDrive/cs417_g11_qlora/adapters/lora_fp16 --data_dir /content/drive/MyDrive/cs417_g11_qlora/data --out_dir /content/drive/MyDrive/cs417_g11_qlora/results"
+}

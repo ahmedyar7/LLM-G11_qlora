@@ -1,0 +1,17 @@
+RATING RUBRIC - CS417 G11 (score every answer 1-5, whole numbers only)
+
+Read the question, the abstract and the reference answer first, then rate the model answer.
+
+correctness        Does the first word (yes / no / maybe) match reference_label, and does the
+                   explanation reach the same conclusion as reference_answer?
+                   5 = same label and same conclusion   3 = right label, weak or partly wrong reasoning
+                   1 = wrong label or opposite conclusion
+relevance          Does it answer THIS question using THIS study?
+                   5 = fully on topic   3 = partly generic   1 = off topic
+factual_accuracy   Is every factual claim supported by the abstract (numbers, direction of effects)?
+                   5 = no errors   3 = one minor error or unsupported claim   1 = invented or contradicted facts
+clarity_usefulness Is it clear, concise and useful to a clinician reading it?
+                   5 = clear and complete   3 = understandable but rambling or cut off   1 = confusing
+
+Rules: rate each answer on its own merits; do not guess which model wrote it; compare the 3 answers
+to the same question for consistency; comments are optional. Do not open blind_key.csv.

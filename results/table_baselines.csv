@@ -1,0 +1,4 @@
+tag,accuracy,acc_ci_low,acc_ci_high,macro_f1,f1_ci_low,f1_ci_high,recall_yes,recall_no,recall_maybe,gpu_mem_after_load_gb,peak_gpu_mem_eval_gb,gen_label_accuracy
+baseline_fp16,0.555,0.505,0.605,0.2429,0.2263,0.2608,1.0,0.0074,0.0,2.875,3.355,0.5
+baseline_nf4,0.5625,0.515,0.6125,0.2686,0.2387,0.305,1.0,0.0222,0.0227,1.074,1.554,0.5
+majority_class (always 'yes'),0.5525,,,0.2373,,,,,,,,

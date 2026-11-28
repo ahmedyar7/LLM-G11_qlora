@@ -1,0 +1,5 @@
+scenario,MB_per_transfer,MB_per_round,GB_total_all_rounds,seconds_per_client_per_round,reduction_vs_full_%
+Full fine-tuning: send the whole fp16 model,2944.44,29444.4,287.54,2470.0,0.0
+LoRA: send only the adapter (fp32),70.49,704.9,6.88,59.1,97.61
+QLoRA: send only the adapter (fp32),70.49,704.9,6.88,59.1,97.61
+Either adapter cast to fp16 (calculated),35.22,352.2,3.44,29.5,98.8

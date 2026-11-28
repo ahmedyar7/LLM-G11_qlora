@@ -1,0 +1,65 @@
+{
+  "tag": "qlora_nf4",
+  "base": "nf4",
+  "double_quant": true,
+  "optim": "paged_adamw_32bit",
+  "gpu": "Tesla T4",
+  "compute_dtype": "fp16",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": "q_proj k_proj v_proj o_proj gate_proj up_proj down_proj",
+  "trainable_params": 18464768,
+  "total_params": 1562179072,
+  "trainable_pct": 1.182,
+  "n_train": 500,
+  "n_val": 100,
+  "epochs": 3,
+  "steps": 96,
+  "batch_size": 4,
+  "grad_accum": 4,
+  "effective_batch": 16,
+  "lr": 0.0002,
+  "max_len": 768,
+  "grad_ckpt": true,
+  "mem_after_load_gb": 1.074,
+  "mem_after_peft_gb": 1.578,
+  "peak_train_alloc_gb": 6.722,
+  "peak_train_reserved_gb": 13.365,
+  "train_time_s": 889.4,
+  "train_time_min": 14.82,
+  "sec_per_step": 9.26,
+  "train_loss_mean": 1.6198,
+  "train_loss_last_logged": 1.4447,
+  "val_loss_final": 1.742,
+  "val_loss_by_epoch": [
+    {
+      "epoch": 1.0,
+      "eval_loss": 1.6963
+    },
+    {
+      "epoch": 2.0,
+      "eval_loss": 1.721
+    },
+    {
+      "epoch": 3.0,
+      "eval_loss": 1.742
+    },
+    {
+      "epoch": 3.0,
+      "eval_loss": 1.742
+    }
+  ],
+  "adapter_bytes": 73911112,
+  "adapter_mb": 70.49,
+  "full_model_bytes": 3087467144,
+  "storage_reduction_pct": 97.606,
+  "seed": 42,
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.23.0",
+    "peft": "0.21.3",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.16.0"
+  }
+}

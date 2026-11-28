@@ -1,0 +1,17 @@
+metric,lora_fp16
+GPU,Tesla T4
+Precision,"fp16 base weights, fp32 LoRA weights, fp16 mixed precision"
+Optimizer,adamw_torch
+Batch size x grad accum = effective,4 x 4 = 16
+Optimizer steps,96
+Trainable parameters,"18,464,768 (1.182% of 1,562,179,072)"
+"GPU memory, base model loaded (GB)",2.875
+"GPU memory, + LoRA adapters (GB)",2.944
+"Peak GPU memory during training, allocated (GB)",7.545
+"Peak GPU memory during training, reserved (GB)",14.107
+Training time (min),11.49
+Seconds per optimizer step,7.18
+Final validation loss,1.7108
+Adapter file (MB),70.49
+Full model file (MB),2944.4
+Storage reduction (%),97.606

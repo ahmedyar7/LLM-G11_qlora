@@ -1,0 +1,5 @@
+adapter,test-time base,tag,accuracy,acc_ci,macro_f1,f1_ci,gpu_mem_after_load_gb,peak_gpu_mem_eval_gb
+LoRA adapter (trained fp16),fp16,lora_fp16,0.73,"[0.685, 0.7725]",0.5094,"[0.4805, 0.537]",2.944,3.644
+LoRA adapter (trained fp16),NF4,lora_fp16_on_nf4,0.695,"[0.6475, 0.74]",0.4865,"[0.4548, 0.5157]",1.143,1.847
+QLoRA adapter (trained NF4),fp16,qlora_nf4_on_fp16,0.6925,"[0.645, 0.735]",0.4628,"[0.4274, 0.4936]",2.944,3.644
+QLoRA adapter (trained NF4),NF4,qlora_nf4,0.7025,"[0.655, 0.745]",0.4892,"[0.4584, 0.5167]",1.143,1.847

@@ -1,0 +1,4 @@
+pair,weighted_kappa,exact_agreement,within_1_point
+ahmed vs fatima,0.673,0.517,0.85
+ahmed vs umar,0.861,0.708,0.975
+fatima vs umar,0.611,0.458,0.85

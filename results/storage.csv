@@ -1,0 +1,5 @@
+item,bytes,source,MB,reduction_vs_full_%,fraction_of_full
+"Full model, fp16 safetensors (measured file)",3087467144,measured,2944.44,0.0,1.0
+"LoRA adapter, fp32 (measured file)",73911112,measured,70.49,97.606,0.02394
+"QLoRA adapter, fp32 (measured file)",73911112,measured,70.49,97.606,0.02394
+Adapter if saved in fp16 (params x 2 bytes),36929536,calculated,35.22,98.804,0.01196

@@ -1,0 +1,17 @@
+metric,LoRA (16-bit),QLoRA (4-bit),QLoRA vs LoRA (%)
+Base weight precision,fp16,4-bit NF4 + double quant,
+LoRA weight precision,fp32,fp32,
+Optimizer,adamw_torch,paged_adamw_32bit,
+Batch size x grad accum,4 x 4,4 x 4,
+Optimizer steps,96,96,
+Trainable parameters,18464768,18464768,
+"GPU memory, base model loaded (GB)",2.875,1.074,-62.6
+"GPU memory, + LoRA, before training (GB)",2.944,1.578,-46.4
+"Peak GPU memory in training, allocated (GB)",7.545,6.722,-10.9
+"Peak GPU memory in training, reserved (GB)",14.107,13.365,-5.3
+Training overhead = peak - before training (GB),4.601,5.144,11.8
+Training time (min),11.49,14.82,29.0
+Seconds per optimizer step,7.18,9.26,29.0
+Final validation loss,1.7108,1.742,1.8
+Adapter file (MB),70.49,70.49,0.0
+Storage reduction vs full model (%),97.606,97.606,0.0

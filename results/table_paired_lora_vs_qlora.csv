@@ -1,0 +1,2 @@
+lora_right_only,qlora_right_only,mcnemar_p,agreement,acc_diff,acc_diff_ci_low,acc_diff_ci_high,f1_diff,f1_diff_ci_low,f1_diff_ci_high,margin
+21,10,0.0708,0.9075,-0.0275,-0.055,0.0,-0.0202,-0.041,0.0011,0.05
