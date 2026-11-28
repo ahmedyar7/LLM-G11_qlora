@@ -1,0 +1,41 @@
+# Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model weights and training checkpoints
+adapters/
+checkpoints/
+checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Training logs
+logs/
+wandb/
+runs/
+
+# Dataset and cache files
+data/
+.cache/
+.cache_huggingface/
+
+# Environment and credentials
+.env
+.env.*
+.venv/
+venv/
+secrets.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
