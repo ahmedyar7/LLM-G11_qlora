@@ -309,7 +309,27 @@ The trained PEFT adapters allow inference without repeating fine-tuning. Each fo
 
 Both require the original `Qwen/Qwen2.5-1.5B-Instruct` base model. For the main comparison, load the LoRA adapter with an fp16 base and the QLoRA adapter with an NF4 base using double quantization and fp16 compute. Download the entire corresponding adapter folder. If access is restricted, request access from the repository maintainers.
 
-## 13. References
+## Live Interactive Demo
+
+The MedTune-Bench application is deployed on Hugging Face Spaces, allowing users to compare the baseline, LoRA-trained and QLoRA-trained models on medical research questions.
+
+- [Launch Live Demo](https://huggingface.co/spaces/Umar-Malik-2006/MedTune-Bench)
+- [LoRA Trained Adapter](https://huggingface.co/Umar-Malik-2006/medtune-lora-fp16)
+- [QLoRA Trained Adapter](https://huggingface.co/Umar-Malik-2006/medtune-qlora-nf4)
+
+### 13. Demo Features
+
+- Side-by-side model comparison
+- Yes/No/Maybe predictions
+- Generated explanations
+- Live inference time measurements
+- Experimental results and performance comparison
+
+**Deployment Note:** The live application uses FP32 CPU inference on free Hugging Face hosting. The original LoRA and QLoRA training experiments were conducted on a Google Colab T4 GPU.
+
+This application is intended for academic research and demonstration purposes only.
+
+## 14. References
 1. T. Dettmers, A. Pagnoni, A. Holtzman, L. Zettlemoyer. **QLoRA: Efficient Finetuning of Quantized LLMs.** NeurIPS 2023.
 2. E. J. Hu, Y. Shen, P. Wallis, Z. Allen-Zhu, Y. Li, S. Wang, L. Wang, W. Chen. **LoRA: Low-Rank Adaptation of Large Language Models.** ICLR 2022.
 3. Q. Jin, B. Dhingra, Z. Liu, W. Cohen, X. Lu. **PubMedQA: A Dataset for Biomedical Research Question Answering.** EMNLP-IJCNLP 2019.
