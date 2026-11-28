@@ -287,14 +287,15 @@ Source: [storage measurements](results/storage.csv) and [communication estimates
 - **Incomplete additional ablations.** Rank, placement, FP4 and double-quantization sweeps are not reported as completed.
 - **Communication cost is estimated** from file sizes. No real network or federated training was run.
 
-## 11. Team and contributions
-| Member | Main responsibilities | Paper |
-|---|---|---|
-| Muhammad Umar Malik | To be confirmed | QLoRA (implement) |
-| Fatima Raza | To be confirmed | QLoRA (implement) |
-| Ahmed Yar | To be confirmed | LoRA (present) |
+## 11. Team and Contributions
 
-Individual implementation responsibilities should be confirmed by the team and documented using the Git history.
+| Member | Assigned Responsibilities |
+|---|---|
+| Muhammad Umar Malik | QLoRA research and implementation, model fine-tuning, training environment setup, GitHub repository management and interactive demo development. |
+| Ahmed Yar | LoRA research and implementation review, baseline evaluation, model performance comparison, GPU memory benchmarking and communication-cost analysis. |
+| Fatima Raza | Dataset preparation and analysis, human evaluation, results visualization, literature review, project documentation and report preparation. |
+
+All three members are jointly responsible for reviewing the experimental findings, preparing the presentation and understanding the overall project methodology.
 
 
 ## 12. Trained model adapters
