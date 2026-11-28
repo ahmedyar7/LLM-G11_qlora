@@ -1,15 +1,38 @@
 # CS417 G11 - QLoRA (4-bit) vs LoRA (16-bit) on PubMedQA
-# Versions checked on PyPI on 28 Nov 2026.
-# torch is NOT listed on purpose: we use the version preinstalled on Google Colab
-# (Colab runtime 2026.10 = Python 3.13, PyTorch 2.11.0). The exact versions used
-# in every run are saved to results/env_versions.json by notebook 00.
+# Fall 2026 - Semester Project
+#
+# Experimental environment:
+# Python: 3.13.16
+# PyTorch: 2.14.1+cu130
+# CUDA: 13.0
+# GPU: NVIDIA Tesla T4
+#
+# PyTorch is intentionally not pinned because we use the
+# preinstalled version in Google Colab.
+# Exact environment versions are recorded in
+# results/env_versions.json by Notebook 00.
+
+# Model loading and fine-tuning
 transformers==5.23.0
 peft==0.21.3
 bitsandbytes==0.50.2
 accelerate==1.16.0
+
+# Dataset preparation
 datasets==5.2.0
-# already on Colab, listed so the repo also works elsewhere (not pinned)
+
+# Evaluation and statistical analysis
 scikit-learn
+scipy
 pandas
+numpy
+
+# Results visualization
 matplotlib
-# gradio is added (pinned) in notebook 07
+
+# Hugging Face deployment
+huggingface_hub
+gradio
+
+# Deployment-specific requirements are generated separately
+# by Notebook 07 for the Hugging Face Space (Python 3.12).
