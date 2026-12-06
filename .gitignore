@@ -39,3 +39,6 @@ Thumbs.db
 # Editor settings
 .vscode/
 .idea/
+
+# Local repository report
+/REPORT.md
